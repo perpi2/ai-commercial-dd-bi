@@ -1,0 +1,73 @@
+{
+  "name": "Nordic Consulting CDD (Deep Navy)",
+  "dataColors": [
+    "#0F2537",
+    "#0284C7",
+    "#137333",
+    "#D97706",
+    "#C5221F",
+    "#64748B",
+    "#38BDF8",
+    "#94A3B8"
+  ],
+  "background": "#F7F9FB",
+  "foreground": "#1E293B",
+  "tableAccent": "#0F2537",
+  "good": "#137333",
+  "neutral": "#D97706",
+  "bad": "#C5221F",
+  "maximum": "#0F2537",
+  "center": "#94A3B8",
+  "minimum": "#C5221F",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#0F2537"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#475569"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Bold",
+      "fontSize": 22,
+      "color": "#0F2537"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#0F2537"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#CBD5E1" } },
+            "radius": 6
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F7F9FB" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

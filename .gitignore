@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+data/*.csv
+data/*.db
+powerbi/data/*.csv
+output/*.html
