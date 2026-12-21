@@ -248,7 +248,7 @@ def generate_erp_dataset(
                     disc_base = 4.5
 
                 # Recurring SaaS holds tighter pricing discipline outside Enterprise Auto
-                if prod["is_recurring"] == 1 and cust["segment"] != "Enterprise Automotive":
+                if prod["rec"] == 1 and cust["segment"] != "Enterprise Automotive":
                     disc_base -= 1.8
 
                 discount_pct = round(max(0.0, min(35.0, rng.gauss(disc_base, 2.2))), 2)
