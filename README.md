@@ -2,6 +2,9 @@
 
 An end-to-end **SQL → AI → Power BI** portfolio project demonstrating how modern strategy & M&A teams turn messy B2B ERP/CRM order data into a reconciled Star Schema, verified executive `"So What?"` insights, and an executive Power BI dashboard.
 
+## Power BI Dashboard Preview (FY 2026)
+![Power BI Executive Overview](docs/powerbi_executive_overview.jpg)
+
 ## Architecture
 ```text
 +-----------------------+     +----------------------------+     +----------------------------+
